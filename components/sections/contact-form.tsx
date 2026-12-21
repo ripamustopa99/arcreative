@@ -3,6 +3,7 @@
 import { useState, type FormEvent } from "react";
 import { ArrowRight } from "lucide-react";
 import { whatsappUrl } from "@/data/site";
+import { CustomSelect } from "@/components/ui/custom-select";
 
 const projectTypes = [
   "Brand identity",
@@ -84,25 +85,13 @@ export function ContactForm() {
         <label htmlFor="proyek" className={label}>
           Jenis proyek
         </label>
-        <select id="proyek" name="proyek" className={field} defaultValue={projectTypes[0]}>
-          {projectTypes.map((item) => (
-            <option key={item} value={item} className="bg-background">
-              {item}
-            </option>
-          ))}
-        </select>
+        <CustomSelect id="proyek" name="proyek" options={projectTypes} className={field} />
       </div>
       <div>
         <label htmlFor="anggaran" className={label}>
           Kisaran anggaran
         </label>
-        <select id="anggaran" name="anggaran" className={field} defaultValue={budgets[0]}>
-          {budgets.map((item) => (
-            <option key={item} value={item} className="bg-background">
-              {item}
-            </option>
-          ))}
-        </select>
+        <CustomSelect id="anggaran" name="anggaran" options={budgets} className={field} />
       </div>
       <div className="sm:col-span-2">
         <label htmlFor="detail" className={label}>

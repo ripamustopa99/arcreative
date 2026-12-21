@@ -6,8 +6,8 @@ export const site = {
   tagline: "Architecting Creativity, Defining The Future.",
   description:
     "ARCREATIVE adalah digital creative agency yang menyatukan strategi, desain, konten, dan teknologi untuk membangun pengalaman digital yang bermakna.",
-  url: "https://arcreative.example",
-  email: "halo@arcreative.example",
+  url: "https://arcreative.com",
+  email: "arcreativenetworking@gmail.com",
   whatsapp: {
     // Format internasional tanpa tanda + atau spasi
     number: "6281234567890",
