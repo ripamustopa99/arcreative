@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <pattern id="rereng" width="300" height="260" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <path d="M26 -20V280M44 -20V280M154 -20V280M234 -20V280" />
+      <path d="M78 52C59 68 61 91 79 105C97 90 98 68 78 52ZM78 55V101M79 70C68 69 67 62 67 60M79 81C89 79 91 73 91 70M79 91C69 89 68 84 68 82" />
+      <path d="M188 194C162 164 166 133 190 111C215 135 216 163 188 194ZM188 190C187 163 189 137 190 114M187 171C176 168 174 159 173 154M188 158C200 156 203 147 204 143M188 145C180 141 179 134 179 130M190 171C200 167 203 161 204 157" />
+      <circle cx="190" cy="137" r="7" />
+    </pattern>
+    <radialGradient id="text-clear" cx="25%" cy="48%" r="62%">
+      <stop offset="0" stop-color="#000" stop-opacity=".04" />
+      <stop offset=".58" stop-color="#fff" stop-opacity=".28" />
+      <stop offset="1" stop-color="#fff" />
+    </radialGradient>
+    <mask id="keep-doodles-at-edges">
+      <rect width="1600" height="900" fill="url(#text-clear)" />
+    </mask>
+  </defs>
+  <g mask="url(#keep-doodles-at-edges)" opacity=".72">
+    <rect width="1600" height="900" fill="url(#rereng)" stroke="none" />
+    <path d="M790 142C920 44 1017 248 1144 166S1372 68 1512 172" />
+    <path d="M768 176C901 82 1000 282 1127 202S1350 103 1491 208" />
+    <path d="M-70 720C115 573 279 825 458 684S744 511 908 628" />
+    <path d="M-53 756C131 610 294 859 478 718S756 550 926 665" />
+    <g transform="translate(1288 530)">
+      <path d="M0 148C-10 95 8 44 55 0C105 46 122 95 108 148" />
+      <path d="M8 137C30 115 79 115 101 137M13 111C35 91 74 91 96 111M24 82C43 66 66 66 84 82M39 54C50 45 60 45 70 54" />
+      <path d="M54 148V9M24 82C17 68 10 67 3 68M84 82C92 68 99 67 106 68M13 111C4 101-3 101-10 103M96 111C105 101 112 101 119 103" />
+      <circle cx="54" cy="9" r="5" />
+      <circle cx="3" cy="68" r="4" />
+      <circle cx="106" cy="68" r="4" />
+    </g>
+    <g transform="translate(260 145)">
+      <path d="M0 0C46 24 61 71 112 85C162 99 181 131 203 173" />
+      <path d="M0 0C29 55 47 102 112 116C168 128 184 154 203 173" />
+      <path d="M112 85C106 65 111 47 132 32C152 48 153 67 139 89M112 116C106 98 112 83 131 70C150 86 151 101 139 119" />
+      <circle cx="0" cy="0" r="5" />
+      <circle cx="203" cy="173" r="5" />
+    </g>
+  </g>
+</svg>
