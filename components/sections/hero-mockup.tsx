@@ -78,23 +78,23 @@ function MockupCard({ item, config }: MockupCardProps) {
                 alt=""
                 fill
                 sizes="(max-width: 640px) 80vw, 350px"
-                className="object-cover opacity-70 grayscale"
+                className="object-cover"
               />
               <div
                 aria-hidden
-                className="absolute inset-0 bg-gradient-to-t from-background/95 via-background/65 to-background/50"
+                className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/45 to-black/25"
               />
             </>
           )}
-          <div className="relative z-10">
-            <p className="text-xs uppercase tracking-[0.18em] text-muted">
+          <div className="relative z-10 text-white [text-shadow:0_1px_12px_rgb(0_0_0/0.5)]">
+            <p className="text-xs uppercase tracking-[0.18em] text-white/80">
               {item.category}
             </p>
             <p className="heading-editorial mt-1 text-lg">{item.brand}</p>
             <p className="heading-editorial mt-4 text-5xl sm:mt-6 sm:text-6xl">
               {item.metric}
             </p>
-            <p className="mt-2 max-w-[24ch] text-sm text-muted">{item.label}</p>
+            <p className="mt-2 max-w-[24ch] text-sm text-white/85">{item.label}</p>
           </div>
         </article>
       </Reveal>
